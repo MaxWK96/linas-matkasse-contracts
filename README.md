@@ -35,6 +35,11 @@ This project demonstrates a decentralized supply chain tracking system for Linas
 - EcoLoyaltyToken: `0x083ba3725f579FFeB01297Cb9A33bBc5Be4d16ff`
 - RewardManager: `0x49E5DF81AE16Ec73b40dD9EA6C22e8513D327e50`
 
+## 🌐 Frontend
+
+**Live Demo:** https://linas-matkasse-maxkarlsson.netlify.app  
+**Frontend Repository:** https://github.com/MaxWK96/linas-matkasse-frontend
+
 ---
 
 ## Problem Statement
