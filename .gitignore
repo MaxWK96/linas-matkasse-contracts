@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Hardhat files
+cache/
+artifacts/
+
+# TypeChain files
+typechain-types/
+
+# Hardhat network fork
+.hardhat_network_fork_cache
+
+# Coverage reports
+coverage/
+coverage.json
+
+# Sensitive files
+.env
+
+# OS files
+.DS_Store
+
+# IDE files
+.vscode/
+.idea/
+
+# History
+.history/
+
+# Build files
+dist/
+build/

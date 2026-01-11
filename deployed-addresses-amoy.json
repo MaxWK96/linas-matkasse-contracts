@@ -1,0 +1,15 @@
+{
+  "network": "Amoy Testnet",
+  "chainId": 80002,
+  "deployer": "0xd27673C4F38680C0968086Bb833eb876eeB65546",
+  "contracts": {
+    "ProductRegistry": "0x055d83CFE46E15349613566c8ddB065b4E1D57a5",
+    "EcoLoyaltyToken": "0x083ba3725f579FFeB01297Cb9A33bBc5Be4d16ff",
+    "RewardManager": "0x49E5DF81AE16Ec73b40dD9EA6C22e8513D327e50"
+  },
+  "explorers": {
+    "ProductRegistry": "https://amoy.polygonscan.com/address/0x055d83CFE46E15349613566c8ddB065b4E1D57a5",
+    "EcoLoyaltyToken": "https://amoy.polygonscan.com/address/0x083ba3725f579FFeB01297Cb9A33bBc5Be4d16ff",
+    "RewardManager": "https://amoy.polygonscan.com/address/0x49E5DF81AE16Ec73b40dD9EA6C22e8513D327e50"
+  }
+}
